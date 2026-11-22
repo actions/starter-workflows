@@ -4,8 +4,9 @@
 # documentation.
 
 # MCP Drift Check statically reviews Model Context Protocol configuration files
-# for mutable package references (npm/npx, bunx, pnpm, yarn, uvx). It does not execute discovered MCP
-# servers, download discovered packages, require an API token, or upload configs.
+# for mutable package references (npm/npx, bunx, pnpm, yarn, uvx).
+# It does not execute discovered MCP servers, download packages, require
+# an API token, or upload configurations.
 
 name: MCP Drift Check
 
