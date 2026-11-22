@@ -1,7 +1,7 @@
 {
   "name": "MCP Drift Check",
   "creator": "Tom Elias",
-  "description": "Statically detect mutable npm/npx package references in MCP configs before AI agents run them.",
+  "description": "Statically check mutable package references in MCP configs without running discovered servers.",
   "iconName": "code",
   "categories": ["Code Scanning"]
 }
