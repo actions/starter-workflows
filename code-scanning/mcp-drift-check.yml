@@ -4,7 +4,7 @@
 # documentation.
 
 # MCP Drift Check statically reviews Model Context Protocol configuration files
-# for mutable npm/npx package references. It does not execute discovered MCP
+# for mutable package references (npm/npx, bunx, pnpm, yarn, uvx). It does not execute discovered MCP
 # servers, download discovered packages, require an API token, or upload configs.
 
 name: MCP Drift Check
@@ -31,13 +31,13 @@ jobs:
 
       - name: Scan MCP configuration
         id: mcp
-        uses: tomelias10/mcp-drift-check@154b8f0897022d720bbe03e2bc882f82c761c1fb # v0.2.3
+        uses: tomelias10/mcp-drift-check@14309f05fa957542cb189490cbcf80f21094d4bc # hardened Action commit
         with:
           fail-on-high: 'false'
 
       - name: Upload MCP Drift Check results to GitHub Code Scanning
         if: always()
-        uses: github/codeql-action/upload-sarif@1190a975f95ce23525efb6a3fc21ea29567c1b52 # v3
+        uses: github/codeql-action/upload-sarif@2892aa5e19bbd11bc0cff5427e3b750a04d9e3c2 # v4.38.2
         with:
           sarif_file: ${{ steps.mcp.outputs.sarif-file }}
 
