@@ -1,0 +1,7 @@
+{
+  "name": "MCP Drift Check",
+  "creator": "Tom Elias",
+  "description": "Statically check mutable package references in MCP configs without running discovered servers.",
+  "iconName": "code",
+  "categories": ["Code Scanning"]
+}
