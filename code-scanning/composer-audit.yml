@@ -7,8 +7,9 @@
 # If you do not commit composer.lock or require package installations before auditing:
 #
 #   1. Set up appropriate `php-version`
-#   2. Run `$ composer install` (with `COMPOSER_AUTH` if applicable)
-#   3. Run `$ composer audit` without the `--locked` flag
+#   2. Remove `sparse-checkout` and `sparse-checkout-cone-mode` to check out the full project
+#   3. Run `$ composer install` (with `COMPOSER_AUTH` if applicable)
+#   4. Run `$ composer audit` without the `--locked` flag
 #
 # See: https://github.com/typisttech/composer-audit-to-sarif-action#audit-based-on-installed-packages
 
