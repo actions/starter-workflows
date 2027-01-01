@@ -29,6 +29,10 @@ on:
 jobs:
   appknox:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read # only required for private repositories
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4

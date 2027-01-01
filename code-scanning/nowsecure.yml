@@ -32,6 +32,10 @@ jobs:
   nowsecure:
     name: NowSecure
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read # only required for private repositories
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -44,7 +48,7 @@ jobs:
         with:
           token: ${{ secrets.NS_TOKEN }}
           app_file: app-debug.apk                 # Update this to a path to your .ipa or .apk
-          group_id: {{ groupId }}                 # Update this to your desired Platform group ID
+          group_id: '{{ groupId }}'               # Update this to your desired Platform group ID
 
       - name: Upload SARIF file
         uses: github/codeql-action/upload-sarif@v3
