@@ -20,6 +20,10 @@ on:
 jobs:
   SCS:
     runs-on: windows-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read # only required for private repositories
     steps:
       - uses: actions/checkout@v4
       - uses: nuget/setup-nuget@04b0c2b8d1b97922f67eca497d7cf0bf17b8ffe1

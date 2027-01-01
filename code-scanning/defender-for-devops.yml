@@ -30,6 +30,10 @@ jobs:
   MSDO:
     # currently only windows latest is supported
     runs-on: windows-latest
+    permissions:
+      contents: read
+      security-events: write
+      actions: read # only required for private repositories
 
     steps:
     - uses: actions/checkout@v4
